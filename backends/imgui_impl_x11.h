@@ -3,8 +3,8 @@
 
 // Implemented features:
 //  [ ] Platform: Clipboard support
-//  [ ] Platform: Mouse support.
-//  [ ] Platform: Keyboard support.
+//  [X] Platform: Mouse support.
+//  [X] Platform: Keyboard support.
 //  [ ] Platform: Gamepad support.
 //  [ ] Platform: Mouse cursor shape and visibility (ImGuiBackendFlags_HasMouseCursors). Disable with 'io.ConfigFlags |= ImGuiConfigFlags_NoMouseCursorChange'.
 
